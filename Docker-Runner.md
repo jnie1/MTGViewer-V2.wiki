@@ -14,3 +14,4 @@ then restart the systemctl to rerun the latest docker image
 * systemctl enable docker_boot.service
 * systemctl start docker_boot.service
 * systemctl stop docker_boot.service
+* systemctl status docker_boot.service
