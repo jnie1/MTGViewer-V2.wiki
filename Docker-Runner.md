@@ -1,3 +1,5 @@
+When Building new image to ECR 
+1. docker build --build-arg VITE_API_URL=https://localhost {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:latest
 When pulling new image from ECR use this
 
 docker pull {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:latest
