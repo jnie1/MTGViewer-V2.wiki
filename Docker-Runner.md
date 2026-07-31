@@ -4,11 +4,11 @@ When Building new image to ECR
 
 When pulling new image from ECR use this
 
-docker pull {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:latest
+2. docker pull {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:latest
 
 this will pull the latest image from ECR then
 
-1. docker run -p 0.0.0.0:8080:8080 --env-file ./dev.env 703641002716.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2
+3. docker run -p 0.0.0.0:8080:8080 --env-file ./dev.env 703641002716.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2
 
 There's an systemclt that runs the docker service on ec2 start up 
 
