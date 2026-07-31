@@ -12,7 +12,7 @@
 
 - There's an systemclt that runs the docker service on ec2 start up 
 
-# when there's a new docker image 
+# When there's a new docker image 
 
 - stop the docker_boot.service then pull the new docker image via docker pull <image>.latest
 then restart the systemctl to rerun the latest docker image
