@@ -1,6 +1,6 @@
 # When Building new image to ECR 
 
-1. docker build --build-arg VITE_API_URL=http://mtgapi.ddns.net/ -t mtg-viewer-v2:{version} .
+1. docker build --build-arg VITE_API_URL=http://mtgviewer.ddns.net/ -t mtg-viewer-v2:{version} .
 2. docker tag mtg-viewer-v2:{version} 703641002716.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:{version}
 # When pulling new image from ECR use this
 
