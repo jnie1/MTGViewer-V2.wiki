@@ -15,7 +15,7 @@ docker pull {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:latest
 * running the image
 
 ```bash
-docker run -p 0.0.0.0:80:8080 --env-file ./dev.env {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:latest
+docker run --publish 0.0.0.0:80:8080 --env-file ./dev.env {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:latest
 ```
 
 - There's an systemclt that runs the docker service on ec2 start up 
