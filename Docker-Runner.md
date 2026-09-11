@@ -20,7 +20,11 @@ docker run --publish 0.0.0.0:80:8080 --env-file ./dev.env {ecr id}.dkr.ecr.us-ea
 
 - There's an systemclt that runs the docker service on ec2 start up 
 
-# When there's a new docker image 
+# When there's a new docker image  
+
+```bash
+docker pull {uri from console}
+```
 
 - stop the docker_boot.service then pull the new docker image via docker pull then restart the systemctl to rerun the latest docker image
 
