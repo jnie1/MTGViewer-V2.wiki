@@ -3,7 +3,7 @@
 ### Building
 
 ```bash
-docker build --build-arg VITE_API_URL=http://mtgviewer.ddns.net/ --tag mtg-viewer-v2:latest .
+docker build --tag mtg-viewer-v2:latest --build-arg VITE_API_URL=http://mtgviewer.ddns.net/ .
 ```
 
 ### Running the Image
