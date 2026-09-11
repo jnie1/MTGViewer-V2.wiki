@@ -1,23 +1,32 @@
 # When Building new image to ECR 
 
-1. docker build --build-arg VITE_API_URL=http://mtgviewer.ddns.net/ -t mtg-viewer-v2:{version} .
-2. docker tag mtg-viewer-v2:{version} 703641002716.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:{version}
+```bash
+docker build --tag mtg-viewer-v2:latest --build-arg VITE_API_URL=http://mtgviewer.ddns.net/ .
+```
+
 # When pulling new image from ECR use this
 
-2. docker pull {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:latest
+- this will pull the latest image from ECR
 
-- this will pull the latest image from ECR then
+```bash
+docker pull {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:latest
+```
 
-3. docker run -p 0.0.0.0:80:8080 --env-file ./dev.env {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2
+* running the image
+
+```bash
+docker run -p 0.0.0.0:80:8080 --env-file ./dev.env {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:latest
+```
 
 - There's an systemclt that runs the docker service on ec2 start up 
 
 # When there's a new docker image 
 
-- stop the docker_boot.service then pull the new docker image via docker pull <image>.latest
-then restart the systemctl to rerun the latest docker image
+- stop the docker_boot.service then pull the new docker image via docker pull then restart the systemctl to rerun the latest docker image
 
-* systemctl enable docker_boot.service
-* systemctl start docker_boot.service
-* systemctl stop docker_boot.service
-* systemctl status docker_boot.service
+```bash
+systemctl enable docker_boot.service
+systemctl start docker_boot.service
+systemctl stop docker_boot.service
+systemctl status docker_boot.service
+```
