@@ -35,9 +35,9 @@ systemctl stop docker_boot.service
 systemctl disable docker_boot.service
 
 # update service with new image uri
-
 systemctl enable docker_boot.service
 systemctl daemon-restart
+
 systemctl start docker_boot.service
 systemctl status docker_boot.service
 ```
