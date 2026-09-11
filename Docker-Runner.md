@@ -31,9 +31,13 @@ docker pull {ecr id}.dkr.ecr.us-east-1.amazonaws.com/mtg/mtg-viewer-v2:latest
 systemclt runs the docker service on ec2 start up 
 
 ```bash
+systemctl stop docker_boot.service
+systemctl disable docker_boot.service
+
+# update service with new image uri
+
 systemctl enable docker_boot.service
 systemctl daemon-restart
 systemctl start docker_boot.service
-systemctl stop docker_boot.service
 systemctl status docker_boot.service
 ```
