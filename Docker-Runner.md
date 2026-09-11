@@ -26,6 +26,7 @@ docker run --publish 0.0.0.0:80:8080 --env-file ./dev.env {ecr id}.dkr.ecr.us-ea
 
 ```bash
 systemctl enable docker_boot.service
+systemctl daemon-restart
 systemctl start docker_boot.service
 systemctl stop docker_boot.service
 systemctl status docker_boot.service
